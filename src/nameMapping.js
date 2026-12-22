@@ -251,6 +251,7 @@ export const nameMapping = {
         jnb: ["jnb", "jana small finance bank", "jsfb"],
         usfb: ["usfb", "ujjivan small finance bank", "ujvn"],
         citi: ["citi", "citi bank"],
+        onecard: ["onecard", "one card"],
     },
     cardschemes: {
         amex: ["amex", "american express"],

@@ -64,6 +64,7 @@ export default {
         paypal: "card",
         rupay: "card",
         visa: "card",
+        onecard: "card",
         epaylater: "paylater",
         freecharge: "paylater",
         kotak: "paylater",
